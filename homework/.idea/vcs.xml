@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/CMST" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/CMST/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2024f_midterm/OOP2024f_midterm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2024f_midterm/OOP2024f_midterm/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW1/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW2/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW3/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW5" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OOP2025f_HW5/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midterm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midterm/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midterm_extra" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midterm_extra/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midtest" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/midtest/cmake-build-debug/_deps/googletest-src" vcs="Git" />
+  </component>
+</project>
